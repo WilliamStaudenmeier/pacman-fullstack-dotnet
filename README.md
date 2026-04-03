@@ -1,8 +1,6 @@
 # pacman-fullstack-dotnet
 
-Check out the link here to play the game: 
-
-Project name: pacman-fullstack-dotnet
+Check out the link here to play the game: https://pacman-fullstack-dotnet.vercel.app
 
 Pacman game project with a JavaScript client and a C# .NET backend for leaderboard APIs.
 
